@@ -1,0 +1,80 @@
+[
+  {
+    "date": "2025-11-30",
+    "debit_balances": 1214321,
+    "free_credit_cash": 202131,
+    "free_credit_margin": 194418
+  },
+  {
+    "date": "2025-12-31",
+    "debit_balances": 1225597,
+    "free_credit_cash": 211720,
+    "free_credit_margin": 199762
+  },
+  {
+    "date": "2026-01-31",
+    "debit_balances": 1279042,
+    "free_credit_cash": 203700,
+    "free_credit_margin": 196911
+  },
+  {
+    "date": "2026-02-28",
+    "debit_balances": 1253192,
+    "free_credit_cash": 205060,
+    "free_credit_margin": 200047
+  },
+  {
+    "date": "2026-03-31",
+    "debit_balances": 1220922,
+    "free_credit_cash": 221860,
+    "free_credit_margin": 205600
+  },
+  {
+    "date": "2026-04-30",
+    "debit_balances": 1304281,
+    "free_credit_cash": 217836,
+    "free_credit_margin": 215445
+  },
+  {
+    "date": "2026-05-31",
+    "debit_balances": 1415557,
+    "free_credit_cash": 206600,
+    "free_credit_margin": 217256
+  },
+  {
+    "date": "2026-06-30",
+    "debit_balances": 1502072,
+    "free_credit_cash": 217441,
+    "free_credit_margin": 223412
+  },
+  {
+    "date": "2026-07-31",
+    "debit_balances": 1417225,
+    "free_credit_cash": 205132,
+    "free_credit_margin": 217305
+  },
+  {
+    "date": "2026-08-31",
+    "debit_balances": 1453832,
+    "free_credit_cash": 207641,
+    "free_credit_margin": 217499
+  },
+  {
+    "date": "2026-09-30",
+    "debit_balances": 1480054,
+    "free_credit_cash": 215328,
+    "free_credit_margin": 218581
+  },
+  {
+    "date": "2026-10-31",
+    "debit_balances": 1448360,
+    "free_credit_cash": 210290,
+    "free_credit_margin": 212890
+  },
+  {
+    "date": "2026-11-30",
+    "debit_balances": 1360714,
+    "free_credit_cash": 214410,
+    "free_credit_margin": 212700
+  }
+]
