@@ -1,4 +1,4 @@
-name: Update Dow/Gold Ratio
+name: Update Macro Indicators
 
 on:
   schedule:
@@ -18,10 +18,11 @@ jobs:
           python-version: "3.12"
       - run: pip install yfinance pandas
       - run: python scrape_dow_gold.py
+      - run: python scrape_sp500_oscillators.py
       - name: Commit updated JSON
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add dow_gold.json
-          git diff --staged --quiet || git commit -m "Update Dow/Gold ratio"
+          git add dow_gold.json sp500_oscillators.json
+          git diff --staged --quiet || git commit -m "Update macro indicators"
           git push
